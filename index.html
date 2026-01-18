@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BrightTech Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>BrightTech Solutions</h1>
+      <nav class="nav">
+        <ul>
+          <li><a href="#home" class="button">Home</a></li>
+          <li><a href="#about" class="button">Services</a></li>
+          <li><a href="#gallery" class="button">Portfolio</a></li>
+          <li><a href="#contact" class="button primary">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container">
+        <h2>We build reliable websites.</h2>
+        <p>Modern, responsive sites for small businesses and teams.</p>
+        <button class="primary">Get a Quote</button>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p>We deliver end-to-end web solutions: design, development, and support.</p>
+        <div class="card-grid">
+          <div class="card">
+            <h3>Web Design</h3>
+            <p>Beautiful, accessible designs that look great on every device.</p>
+            <img src="https://images.unsplash.com/photo-1768590238617-1753353cee60?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Web design concept" />
+          </div>
+          <div class="card">
+            <h3>Development</h3>
+            <p>Fast, secure, and maintainable websites built to last.</p>
+            <img src="https://images.unsplash.com/photo-1768590238279-d83ad108a66a?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Code on screen" />
+          </div>
+          <div class="card">
+            <h3>Values</h3>
+            <p>What we care about:</p>
+            <ul>
+              <li>Quality</li>
+              <li>Transparency</li>
+              <li>Support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2>Latest Projects</h2>
+        <div class="grid">
+          <div class="box"><img src="https://images.unsplash.com/photo-1768076694178-371d3b5ba334?q=80&w=790&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Website project" /></div>
+          <div class="box"><img src="https://images.unsplash.com/photo-1768076694178-371d3b5ba334?q=80&w=790&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Coding project" /></div>
+          <div class="box"><img src="https://images.unsplash.com/photo-1768076694178-371d3b5ba334?q=80&w=790&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Business project" /></div>
+          <div class="box"><img src="https://images.unsplash.com/photo-1768076694178-371d3b5ba334?q=80&w=790&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Design project" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <form action="#" method="post" class="contact-form">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="favorite">Project Type</label>
+            <select id="favorite" name="project_type">
+              <option>Website</option>
+              <option>E-commerce</option>
+              <option>Landing Page</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <span>Preferred Contact</span>
+            <label><input type="radio" name="contact" value="email" /> Email</label>
+            <label><input type="radio" name="contact" value="phone" /> Phone</label>
+          </div>
+          <div class="form-row">
+            <label><input type="checkbox" name="agree" /> I agree to the privacy policy</label>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your project..."></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="primary">Send</button>
+            <button type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 BrightTech Solutions</p>
+    </div>
+  </footer>
+</body>
+</html>
